@@ -1,4 +1,8 @@
-## Hi there 👋
+## Welcome To My Github!!!
+
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/52fe69a2-5e3e-4bbc-9cf2-7a9edfefeef2/thumbnail" alt="Boot.dev profile card" />
+</p>
 
 <!--
 **BradDeA/BradDeA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
