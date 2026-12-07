@@ -1,6 +1,6 @@
 ## Welcome To My Github!!!
 
-<p align="center">
+<p align="center" width="15px" height="15px">
   <img src="https://api.boot.dev/v1/users/public/52fe69a2-5e3e-4bbc-9cf2-7a9edfefeef2/thumbnail" alt="Boot.dev profile card" />
 </p>
 
